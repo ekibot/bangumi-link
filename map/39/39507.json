@@ -62,7 +62,7 @@
       "date": "2025-06-05",
       "type": 2,
       "nsfw": false,
-      "platform": "WEB"
+      "platform": "TV"
     },
     {
       "id": 552077,
@@ -70,7 +70,16 @@
       "nameCN": "飞哥与小佛 第六季",
       "type": 2,
       "nsfw": false,
-      "platform": "WEB"
+      "platform": "TV"
+    },
+    {
+      "id": 735164,
+      "name": "Locker Diaries: Phineas and Ferb",
+      "nameCN": "",
+      "date": "2026-06-06",
+      "type": 2,
+      "nsfw": false,
+      "platform": "TV"
     }
   ],
   "relate": [
@@ -140,8 +149,18 @@
       "dst": 552077
     },
     {
+      "relate": "衍生",
+      "src": 513137,
+      "dst": 735164
+    },
+    {
       "relate": "前传",
       "src": 552077,
+      "dst": 513137
+    },
+    {
+      "relate": "主线故事",
+      "src": 735164,
       "dst": 513137
     }
   ]

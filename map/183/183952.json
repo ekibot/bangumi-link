@@ -1,0 +1,52 @@
+{
+  "id": 183952,
+  "node": [
+    {
+      "id": 183952,
+      "name": "Rush Hour",
+      "nameCN": "尖峰时刻",
+      "date": "2016-03-31",
+      "type": 6,
+      "nsfw": false,
+      "platform": "欧美剧"
+    },
+    {
+      "id": 735823,
+      "name": "Rush  Hour",
+      "nameCN": "尖峰时刻",
+      "type": 6,
+      "nsfw": false,
+      "platform": "其他"
+    },
+    {
+      "id": 735849,
+      "name": "Rush hour 2",
+      "nameCN": "尖峰时刻2",
+      "type": 6,
+      "nsfw": false,
+      "platform": "其他"
+    }
+  ],
+  "relate": [
+    {
+      "relate": "不同演绎",
+      "src": 183952,
+      "dst": 735823
+    },
+    {
+      "relate": "不同演绎",
+      "src": 735823,
+      "dst": 183952
+    },
+    {
+      "relate": "续集",
+      "src": 735823,
+      "dst": 735849
+    },
+    {
+      "relate": "前传",
+      "src": 735849,
+      "dst": 735823
+    }
+  ]
+}

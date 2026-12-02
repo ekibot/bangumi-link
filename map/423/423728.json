@@ -38,6 +38,15 @@
       "platform": "TV"
     },
     {
+      "id": 735151,
+      "name": "Kiff Season 3",
+      "nameCN": "",
+      "date": "2027-01-20",
+      "type": 2,
+      "nsfw": false,
+      "platform": "TV"
+    },
+    {
       "id": 709326,
       "name": "Kiff: Scarm II: The Screamwriter",
       "nameCN": "",
@@ -50,6 +59,7 @@
       "id": 709328,
       "name": "Kiff: The Oddest Sea",
       "nameCN": "",
+      "date": "2026-12-01",
       "type": 2,
       "nsfw": false,
       "platform": "TV"
@@ -74,7 +84,7 @@
     {
       "relate": "续集",
       "src": 709321,
-      "dst": 709326
+      "dst": 735151
     },
     {
       "relate": "续集",
@@ -92,19 +102,29 @@
       "dst": 709324
     },
     {
-      "relate": "前传",
+      "relate": "主线故事",
       "src": 709326,
+      "dst": 735151
+    },
+    {
+      "relate": "主线故事",
+      "src": 709328,
+      "dst": 735151
+    },
+    {
+      "relate": "前传",
+      "src": 735151,
       "dst": 709321
     },
     {
-      "relate": "续集",
-      "src": 709326,
-      "dst": 709328
+      "relate": "番外篇",
+      "src": 735151,
+      "dst": 709326
     },
     {
-      "relate": "前传",
-      "src": 709328,
-      "dst": 709326
+      "relate": "番外篇",
+      "src": 735151,
+      "dst": 709328
     }
   ]
 }

@@ -1,0 +1,54 @@
+{
+  "id": 492350,
+  "node": [
+    {
+      "id": 492350,
+      "name": "有匪 第一季",
+      "nameCN": "",
+      "date": "2018-02-19",
+      "type": 6,
+      "nsfw": false,
+      "platform": "其他"
+    },
+    {
+      "id": 735072,
+      "name": "有匪 第二季",
+      "nameCN": "",
+      "date": "2020-05-15",
+      "type": 6,
+      "nsfw": false,
+      "platform": "其他"
+    },
+    {
+      "id": 735073,
+      "name": "有匪 第三季",
+      "nameCN": "",
+      "date": "2020-08-21",
+      "type": 6,
+      "nsfw": false,
+      "platform": "其他"
+    }
+  ],
+  "relate": [
+    {
+      "relate": "续集",
+      "src": 492350,
+      "dst": 735072
+    },
+    {
+      "relate": "前传",
+      "src": 735072,
+      "dst": 492350
+    },
+    {
+      "relate": "续集",
+      "src": 735072,
+      "dst": 735073
+    },
+    {
+      "relate": "前传",
+      "src": 735073,
+      "dst": 735072
+    }
+  ]
+}
