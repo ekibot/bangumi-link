@@ -1,0 +1,69 @@
+{
+  "id": 736097,
+  "node": [
+    {
+      "id": 736097,
+      "name": "葉問3",
+      "nameCN": "叶问3",
+      "type": 6,
+      "nsfw": false,
+      "platform": "其他"
+    },
+    {
+      "id": 736132,
+      "name": "葉問2",
+      "nameCN": "叶问2：宗师传奇",
+      "type": 6,
+      "nsfw": false,
+      "platform": "其他"
+    },
+    {
+      "id": 736136,
+      "name": "葉問4：完結篇",
+      "nameCN": "叶问4：完结篇",
+      "type": 6,
+      "nsfw": false,
+      "platform": "其他"
+    },
+    {
+      "id": 736133,
+      "name": "葉問",
+      "nameCN": "叶问",
+      "type": 6,
+      "nsfw": false,
+      "platform": "其他"
+    }
+  ],
+  "relate": [
+    {
+      "relate": "前传",
+      "src": 736097,
+      "dst": 736132
+    },
+    {
+      "relate": "续集",
+      "src": 736097,
+      "dst": 736136
+    },
+    {
+      "relate": "续集",
+      "src": 736132,
+      "dst": 736097
+    },
+    {
+      "relate": "前传",
+      "src": 736132,
+      "dst": 736133
+    },
+    {
+      "relate": "续集",
+      "src": 736133,
+      "dst": 736132
+    },
+    {
+      "relate": "前传",
+      "src": 736136,
+      "dst": 736097
+    }
+  ]
+}

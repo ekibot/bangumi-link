@@ -1,0 +1,54 @@
+{
+  "id": 736099,
+  "node": [
+    {
+      "id": 736099,
+      "name": "Shazam! (2023)",
+      "nameCN": "",
+      "date": "2024-06-04",
+      "type": 1,
+      "nsfw": false,
+      "platform": "漫画"
+    },
+    {
+      "id": 736102,
+      "name": "Shazam!: To Hell and Back",
+      "nameCN": "",
+      "date": "2022-04-05",
+      "type": 1,
+      "nsfw": false,
+      "platform": "漫画"
+    },
+    {
+      "id": 736104,
+      "name": "Shazam! (2018)",
+      "nameCN": "",
+      "date": "2020-12-08",
+      "type": 1,
+      "nsfw": false,
+      "platform": "漫画"
+    }
+  ],
+  "relate": [
+    {
+      "relate": "前传",
+      "src": 736099,
+      "dst": 736102
+    },
+    {
+      "relate": "续集",
+      "src": 736102,
+      "dst": 736099
+    },
+    {
+      "relate": "前传",
+      "src": 736102,
+      "dst": 736104
+    },
+    {
+      "relate": "续集",
+      "src": 736104,
+      "dst": 736102
+    }
+  ]
+}

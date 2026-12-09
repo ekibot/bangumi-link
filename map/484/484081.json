@@ -18,6 +18,14 @@
       "type": 6,
       "nsfw": false,
       "platform": "欧美剧"
+    },
+    {
+      "id": 737015,
+      "name": "The  Gentlemen",
+      "nameCN": "绅士们",
+      "type": 6,
+      "nsfw": false,
+      "platform": "其他"
     }
   ],
   "relate": [
@@ -27,8 +35,18 @@
       "dst": 698627
     },
     {
+      "relate": "衍生",
+      "src": 484081,
+      "dst": 737015
+    },
+    {
       "relate": "前传",
       "src": 698627,
+      "dst": 484081
+    },
+    {
+      "relate": "衍生",
+      "src": 737015,
       "dst": 484081
     }
   ]

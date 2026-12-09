@@ -350,6 +350,14 @@
       "type": 2,
       "nsfw": false,
       "platform": "剧场版"
+    },
+    {
+      "id": 736752,
+      "name": "おねがいアイプリ 第2期",
+      "nameCN": "",
+      "type": 2,
+      "nsfw": false,
+      "platform": "TV"
     }
   ],
   "relate": [
@@ -869,9 +877,19 @@
       "dst": 524365
     },
     {
+      "relate": "续集",
+      "src": 622634,
+      "dst": 736752
+    },
+    {
       "relate": "前传",
       "src": 664413,
       "dst": 525084
+    },
+    {
+      "relate": "前传",
+      "src": 736752,
+      "dst": 622634
     }
   ]
 }

@@ -20,10 +20,28 @@
       "platform": "漫画"
     },
     {
+      "id": 736067,
+      "name": "Superman (2016)",
+      "nameCN": "",
+      "date": "2017-01-04",
+      "type": 1,
+      "nsfw": false,
+      "platform": "漫画"
+    },
+    {
       "id": 698783,
       "name": "Superman (2023)",
       "nameCN": "",
       "date": "2023-11-07",
+      "type": 1,
+      "nsfw": false,
+      "platform": "漫画"
+    },
+    {
+      "id": 736087,
+      "name": "Superman (2011)",
+      "nameCN": "",
+      "date": "2012-11-14",
       "type": 1,
       "nsfw": false,
       "platform": "漫画"
@@ -34,6 +52,11 @@
       "relate": "续集",
       "src": 698360,
       "dst": 698794
+    },
+    {
+      "relate": "前传",
+      "src": 698360,
+      "dst": 736067
     },
     {
       "relate": "前传",
@@ -49,6 +72,21 @@
       "relate": "续集",
       "src": 698794,
       "dst": 698783
+    },
+    {
+      "relate": "续集",
+      "src": 736067,
+      "dst": 698360
+    },
+    {
+      "relate": "前传",
+      "src": 736067,
+      "dst": 736087
+    },
+    {
+      "relate": "续集",
+      "src": 736087,
+      "dst": 736067
     }
   ]
 }

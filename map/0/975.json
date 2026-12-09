@@ -390,6 +390,7 @@
       "id": 470667,
       "name": "THE ONE PIECE",
       "nameCN": "航海王",
+      "date": "2027-02-04",
       "type": 2,
       "nsfw": false,
       "platform": "WEB"
@@ -491,6 +492,14 @@
       "type": 2,
       "nsfw": false,
       "platform": "WEB"
+    },
+    {
+      "id": 736883,
+      "name": "CHOPPER’s シーズン2",
+      "nameCN": "",
+      "type": 2,
+      "nsfw": false,
+      "platform": "TV"
     }
   ],
   "relate": [
@@ -1165,6 +1174,11 @@
       "dst": 975
     },
     {
+      "relate": "续集",
+      "src": 617004,
+      "dst": 736883
+    },
+    {
       "relate": "主线故事",
       "src": 640219,
       "dst": 219775
@@ -1173,6 +1187,11 @@
       "relate": "主线故事",
       "src": 640219,
       "dst": 369191
+    },
+    {
+      "relate": "前传",
+      "src": 736883,
+      "dst": 617004
     }
   ]
 }

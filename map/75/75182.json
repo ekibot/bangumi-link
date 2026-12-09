@@ -18,6 +18,14 @@
       "type": 2,
       "nsfw": false,
       "platform": "剧场版"
+    },
+    {
+      "id": 736306,
+      "name": "エスパー魔美",
+      "nameCN": "超能力魔美",
+      "type": 2,
+      "nsfw": false,
+      "platform": "TV"
     }
   ],
   "relate": [
@@ -27,8 +35,18 @@
       "dst": 121738
     },
     {
+      "relate": "不同演绎",
+      "src": 75182,
+      "dst": 736306
+    },
+    {
       "relate": "主线故事",
       "src": 121738,
+      "dst": 75182
+    },
+    {
+      "relate": "不同演绎",
+      "src": 736306,
       "dst": 75182
     }
   ]
